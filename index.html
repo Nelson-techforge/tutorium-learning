@@ -24,7 +24,7 @@
                 <li><a href="#services">Services</a></li>
                 <li><a href="#process">Process</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#consultation-section">Contact</a></li>
             </ul>
             <div class="mobile-menu">
                 <i class="fas fa-bars"></i>
@@ -39,7 +39,7 @@
                 <h1>World-Class Online Tutoring for <span>Ambitious Families</span> Across the Globe</h1>
                 <p class="hero-subtitle">Personalized online tutoring, academic coaching, and exam preparation for children aged 4–18. Helping learners in Nigeria and the diaspora excel with confidence.</p>
                 <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
+                    <a href="#consultation-section" class="btn btn-primary">
                         <i class="fas fa-calendar-check"></i>
                         Book a Free Consultation
                     </a>
@@ -339,22 +339,126 @@
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="cta" id="contact">
-        <div class="container">
-            <h2>Give Your Child the Advantage They Deserve</h2>
-            <p>Join families across the globe who trust Tutorium Learning to support their children's academic journey.</p>
-            <div class="cta-buttons">
-                <a href="https://wa.me/2347080357847" class="btn btn-whatsapp" target="_blank">
-                    <i class="fab fa-whatsapp"></i>
-                    WhatsApp
-                </a>
-            </div>
-            <p style="margin-top: 2rem; font-size: 1.1rem;">
-                <i class="fas fa-globe"></i> Learn From Anywhere. Succeed Everywhere.
-            </p>
+    <!-- Consultation Section -->
+    <section class="consultation-section" id="consultation-section">
+        <div class="section-header">
+            <h2>Book a <span>Free Consultation</span></h2>
+            <p>Tell us about your child and we'll create a personalized learning plan tailored to their needs.</p>
+        </div>
+
+        <div class="form-container">
+            <form id="consultationForm" action="https://formsubmit.co/tutoriumlearning25@gmail.com" method="POST">
+                
+                <!-- FormSubmit Configuration (hidden fields) -->
+                <input type="hidden" name="_subject" value="New Consultation Booking - Tutorium Learning">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" id="redirectUrl" value="">
+                <input type="text" name="_honey" style="display:none">
+
+                <!-- Learner Information -->
+                <h3 class="form-group-title">
+                    <i class="fas fa-user-graduate"></i>
+                    Learner Information
+                </h3>
+
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="learnerName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="learnerName" name="Learner Full Name" placeholder="Enter learner's full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Required <span class="required">*</span></label>
+                        <select id="service" name="Service" required>
+                            <option value="">Select a service</option>
+                            <option value="Private Tutoring">Private Tutoring</option>
+                            <option value="Exam Preparation">Exam Preparation</option>
+                            <option value="Reading Support">Reading Support</option>
+                            <option value="Academic Coaching">Academic Coaching</option>
+                            <option value="English Language">Language Learning</option>
+                            <option value="Coding & Digital Skills">AI, Coding & Digital Skills</option>
+                            <option value="Creative Writing">Creative Writing</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="classLevel">Class / Level <span class="required">*</span></label>
+                        <select id="classLevel" name="Class" required>
+                            <option value="">Select class</option>
+                            <option value="Early Years">Early Years</option>
+                            <option value="Grade 1">Grade 1</option>
+                            <option value="Grade 2">Grade 2</option>
+                            <option value="Grade 3">Grade 3</option>
+                            <option value="Grade 4">Grade 4</option>
+                            <option value="Grade 5">Grade 5</option>
+                            <option value="Grade 6">Grade 6</option>
+                            <option value="Grade 7">Grade 7</option>
+                            <option value="Grade 8">Grade 8</option>
+                            <option value="Grade 9">Grade 9</option>
+                            <option value="Grade 10">Grade 10</option>
+                            <option value="Grade 11">Grade 11</option>
+                            <option value="Grade 12">Grade 12</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age <span class="required">*</span></label>
+                        <input type="number" id="age" name="Age" placeholder="e.g., 8" min="4" max="18" required>
+                    </div>
+                </div>
+
+                <div class="form-divider"></div>
+
+                <!-- Parent/Guardian Information -->
+                <h3 class="form-group-title">
+                    <i class="fas fa-users"></i>
+                    Parent / Guardian Information
+                </h3>
+
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="parentName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="parentName" name="Parent/Guardian Full Name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact">WhatsApp Number / Email <span class="required">*</span></label>
+                        <input type="text" id="contact" name="WhatsApp Number or Email" placeholder="+234... or email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country">Country of Residence <span class="required">*</span></label>
+                        <input type="text" id="country" name="Country of Residence" placeholder="e.g., United Kingdom" required>
+                    </div>
+                </div>
+
+                <div class="info-note">
+                    <i class="fas fa-info-circle"></i>
+                    Your information is secure and will only be used to arrange your free consultation. We'll reach out within 24 hours.
+                </div>
+
+                <div class="submit-buttons">
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        <i class="fas fa-paper-plane"></i>
+                        Submit Consultation Request
+                    </button>
+                    <button type="button" class="btn btn-whatsapp" id="whatsappBtn">
+                        <i class="fab fa-whatsapp"></i>
+                        Send via WhatsApp
+                    </button>
+                </div>
+
+                <div class="error-message" id="errorMessage"></div>
+                <div class="success-message" id="successMessage">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Thank You!</h3>
+                    <p>Your consultation request has been received. We'll contact you shortly.</p>
+                </div>
+            </form>
         </div>
     </section>
+    
 
     <!-- Footer -->
     <footer>
@@ -384,7 +488,7 @@
                 <p><a href="#services">Services</a></p>
                 <p><a href="#process">Our Process</a></p>
                 <p><a href="#about">About Us</a></p>
-                <p><a href="#contact">Contact</a></p>
+                <p><a href="#consultation-section">Contact</a></p>
             </div>
 
             <div class="footer-section">
@@ -396,7 +500,7 @@
             </div>
 
             <div class="footer-section">
-                <h3>Contact Us</h3>
+                <h3>Mesage Us</h3>
                 <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/2347080357847" target="_blank">+234-708-035-7847</a></p>
                 <p><i class="fas fa-envelope"></i> <a href="mailto:tutoriumlearning25@gmail.com">tutoriumlearning25@gmail.com</a></p>
                 <p><i class="fas fa-globe"></i> Serving Nigeria & Diaspora Worldwide</p>
